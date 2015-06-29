@@ -1,4 +1,4 @@
-# Snippet Manager
+## Snippet Manager
 
 We are using location to detect Type (Scope) : PHP, CSS or like. Strictly Location based. Invalid location of snippet will produce undesired results.
 
@@ -26,7 +26,7 @@ This will look like INI and but it is not. It is following same syntax to keep t
 -   No support to see author and license of loaded snippets in editor. Not required.
 -   No Snippet manager yet. Planned.
 
-BLANK TEMPLATE EXAMPLE
+### BLANK TEMPLATE EXAMPLE
 
 [Info]
 tabTrigger=
@@ -44,8 +44,8 @@ license=
 
 ;Code ends here. Again comment is not required.
 
-WORKING SNIPPET EXAMPLE (comments removed)
-------------------------------------------
+### WORKING SNIPPET EXAMPLE (comments removed)
+
 
 [Info]
 tabTrigger=class
@@ -62,7 +62,7 @@ class Classname{
 }
 
 
-## Snippet variables
+### Snippet variables
 
 You can use several variables for snippets to do things like include selected text in a snippet. Available placeholders include:
 
@@ -75,7 +75,7 @@ EDITOR_PATH: the absolute path to the file (e.g. /Users/myaccount/myproject/dir/
 EDITOR_DIRECTORY_PATH: the absolute path to the file’s parent directory (e.g. /Users/myaccount/myproject/dir)
 EDITOR_PROJECT_PATH: the absolute path to the project root directory (e.g. /Users/myaccount/myproject)
 
-###Internal Development Info
+####Internal Development Info
 
 For all snippets
 
