@@ -64,14 +64,14 @@ class Classname{
 
 You can use several variables for snippets to do things like include selected text in a snippet. Available placeholders include:
 
-EDITOR_CURSOR: set editor cursor position
-EDITOR_SELECTION: the selected text, if any, when the snippet is invoked
-EDITOR_SELECTION_LINE: the contents of the first line of the selection when the snippet is invoked
-EDITOR_SELECTION_LINENUMBER: the number of the first selected line in the document when the snippet is invoked
-EDITOR_URL: the URL of the current file (e.g. file://localhost/Users/myaccount/myproject/dir/myfile.html)
-EDITOR_PATH: the absolute path to the file (e.g. /Users/myaccount/myproject/dir/myfile.html)
-EDITOR_DIRECTORY_PATH: the absolute path to the file’s parent directory (e.g. /Users/myaccount/myproject/dir)
-EDITOR_PROJECT_PATH: the absolute path to the project root directory (e.g. /Users/myaccount/myproject)
+EDITOR_CURSOR: set editor cursor position  
+EDITOR_SELECTION: the selected text, if any, when the snippet is invoked  
+EDITOR_SELECTION_LINE: the contents of the first line of the selection when the snippet is invoked  
+EDITOR_SELECTION_LINENUMBER: the number of the first selected line in the document when the snippet is invoked  
+EDITOR_URL: the URL of the current file (e.g. file://localhost/Users/myaccount/myproject/dir/myfile.html)  
+EDITOR_PATH: the absolute path to the file (e.g. /Users/myaccount/myproject/dir/myfile.html)  
+EDITOR_DIRECTORY_PATH: the absolute path to the file’s parent directory (e.g. /Users/myaccount/myproject/dir)  
+EDITOR_PROJECT_PATH: the absolute path to the project root directory (e.g. /Users/myaccount/myproject)  
 
 ####Internal Development Info
 
