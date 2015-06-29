@@ -1,5 +1,3 @@
-## Snippet Manager
-
 We are using location to detect Type (Scope) : PHP, CSS or like. Strictly Location based. Invalid location of snippet will produce undesired results.
 
 No extension or Special name is required. Name is used internally to load content only. So any valid filename would work. You can add any extension you want. We prefer adding .snippet as extension like class.snippet
