@@ -26,38 +26,38 @@ This will look like INI and but it is not. It is following same syntax to keep t
 
 ### BLANK TEMPLATE EXAMPLE
 
-[Info]  
-tabTrigger=  
-desc=  
-author=  
-license=  
+    [Info]  
+    tabTrigger=  
+    desc=  
+    author=  
+    license=  
 
-;Must Section if missed whole Snippet is useless as there is code in it.  
-;If code is missing it would be ignored  
-;It should be last line before code starts. So it be first line which say under this code follows.  
+    ;Must Section if missed whole Snippet is useless as there is code in it.  
+    ;If code is missing it would be ignored  
+    ;It should be last line before code starts. So it be first line which say under this code follows.  
 
-[Snippet]  
-;After Snippet it won’t be valid INI. You can see why :-).  
-;Code starts here. This comment is not required.  
+    [Snippet]  
+    ;After Snippet it won’t be valid INI. You can see why :-).  
+    ;Code starts here. This comment is not required.  
 
-;Code ends here. Again comment is not required.  
+    ;Code ends here. Again comment is not required.  
 
 ### WORKING SNIPPET EXAMPLE (comments removed) 
 
 
-[Info]  
-tabTrigger=class  
-desc=Class Defination  
-author=  
-license=  
+    [Info]  
+    tabTrigger=class  
+    desc=Class Defination  
+    author=  
+    license=  
 
-[Snippet]  
-class Classname{  
- function __constructor()  
- {  
+    [Snippet]  
+    class Classname{  
+     function __constructor()  
+     {  
   
- }  
-}  
+     }  
+    }  
 
 
 ### Snippet variables
