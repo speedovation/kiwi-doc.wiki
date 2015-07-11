@@ -14,8 +14,8 @@ This will look like INI and but it is not. It is following same syntax to keep t
 
 ### Structure info
 
--   info section is must.
--   But don’t break structure or results would be unpredictable. Leave values blank.
+-   info section is must.  
+-   But don’t break structure or results would be unpredictable. Leave values blank.  
 -   You may remove whole section block like Info block and its childs -But just deleting Info tag line and leaving child orphaned will produce error.
 -   Tabtrigger and desc would help when user will use code snippet.
 -   tabTrigger and snippet are mandatory.
