@@ -11,5 +11,5 @@ BaseTheme will loaded first and after that CustomTheme will be loaded. So Custom
 Why like this because in maximum cases we want to overload colors only. So it makes easier to create and customize themes.
 
 ### Examples
-[Base Theme](https://github.com/speedovation/kiwi-skins/blob/master/base/base.qss)
+[Base Theme](https://github.com/speedovation/kiwi-skins/blob/master/base/base.qss)  
 [Custom theme](https://github.com/speedovation/kiwi-skins/blob/master/dark/dark.qss)
